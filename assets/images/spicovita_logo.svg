@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 140" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#166534" />
+      <stop offset="100%" stop-color="#14532D" />
+    </linearGradient>
+    <linearGradient id="gradPulse" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="gradLeaf" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E" />
+      <stop offset="100%" stop-color="#86EFAC" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Logo Icon Badge -->
+  <g transform="translate(15, 15)" filter="url(#shadow)">
+    <!-- Rounded Container -->
+    <rect x="0" y="0" width="110" height="110" rx="28" fill="url(#gradBg)" />
+    
+    <!-- Golden Pulse Grain -->
+    <circle cx="55" cy="62" r="32" fill="url(#gradPulse)" />
+    
+    <!-- Sprout Leaf Rising -->
+    <path d="M 55,18 C 72,35 68,52 55,56 C 42,52 38,35 55,18 Z" fill="url(#gradLeaf)" />
+    
+    <!-- Pure White Central "S" -->
+    <text x="55" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">S</text>
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(145, 0)">
+    <!-- Brand Title -->
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="900" fill="#0F172A" letter-spacing="-0.5">SPICOVITA</text>
+    
+    <!-- Registered Symbol -->
+    <text x="260" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#D97706">®</text>
+    
+    <!-- Tagline -->
+    <text x="3" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#166534" letter-spacing="3">PURE FARM PULSES</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company_profile>
+  <!-- Brand Information -->
+  <brand>
+    <name>SPICOVITA®</name>
+    <legal_name>SPICOVITA FOODS</legal_name>
+    <tagline>Rich in Protein, Naturally Easy to Cook</tagline>
+    <purity_line>Direct from Farms • Zero Added Polish</purity_line>
+    <category>Unpolished Pulses &amp; Staple Food Grains</category>
+  </brand>
+
+  <!-- Founder & Executive Leadership -->
+  <founder>
+    <name>Tinku Krishnan</name>
+    <designation>Founder &amp; Managing Director</designation>
+    <bio>Visionary entrepreneur dedicated to bringing farm-authentic, unpolished, high-protein pulses directly from Karnataka's GI-tagged Kalaburagi belt to urban Indian households.</bio>
+    <photo>assets/images/founder.jpg</photo>
+  </founder>
+
+  <!-- Contact & Communication Channels -->
+  <contact>
+    <contact_person>Tinku Krishnan</contact_person>
+    <contact_number>+91 98450 12345</contact_number>
+    <whatsapp_number>+91 98450 12345</whatsapp_number>
+    <email_primary>tinkukrishnan@live.com</email_primary>
+    <email_business>contact@spicovita.com</email_business>
+    <email_orders>orders@spicovita.com</email_orders>
+    <website_url>https://spicovita.com</website_url>
+  </contact>
+
+  <!-- Regulatory & Government Registrations -->
+  <regulatory>
+    <gst_number>29XXXXX0000X1Z5</gst_number>
+    <fssai_number>21226000000000</fssai_number>
+    <fssai_category>Food Category 06 (Cereals and Pulses - Whole, Broken, Flaked)</fssai_category>
+    <state>Karnataka</state>
+    <state_code>29</state_code>
+    <country_of_origin>India</country_of_origin>
+  </regulatory>
+
+  <!-- Physical Locations (Office & Fulfillment) -->
+  <locations>
+    <registered_office>
+      <company_name>SPICOVITA FOODS</company_name>
+      <address_line>Bengaluru Urban, Karnataka – 560058, India</address_line>
+      <city>Bengaluru</city>
+      <state>Karnataka</state>
+      <pincode>560058</pincode>
+      <country>India</country>
+    </registered_office>
+    <packaging_unit>
+      <facility_name>SPICOVITA Packaging &amp; Fulfillment Hub</facility_name>
+      <address_line>Industrial Suburb / Magadi Road Corridor, Bengaluru, Karnataka – 560091, India</address_line>
+      <city>Bengaluru</city>
+      <state>Karnataka</state>
+      <pincode>560091</pincode>
+    </packaging_unit>
+  </locations>
+</company_profile>
